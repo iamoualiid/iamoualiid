@@ -29,6 +29,8 @@ TAGLINE = ("Machine learning,", "desktop and web.")
 TOPIC = "featured"
 MOST_PROJECTS = 8
 PROJECTS = {  # shown without needing the topic. repo: (title, description, shorter description for phones)
+    "dailycheck-app": ("DailyCheck", "Daily check-in for habits, projects, meals and clothes",
+                       "Habits, projects, meals and clothes"),
     "ai-writing-assistant": ("AI writing assistant", "Summarises an article and links it to passages in a PDF",
                              "Links articles to passages in a PDF"),
     "churn-cml": ("Churn prediction", "Three ways to handle imbalanced data, scored on every push",
