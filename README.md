@@ -1,0 +1,18 @@
+<p>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="828" alt="Oualid Benhamou. Machine learning, desktop and web."></picture>
+<br><br>
+<a href="https://github.com/iamoualiid/churn-cml"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/project-churn-cml-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-churn-cml-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-churn-cml-dark.svg"><img src="assets/project-churn-cml-light.svg" width="828" alt="Churn prediction. Three ways to handle imbalanced data, scored on every push. 2026"></picture></a>
+<a href="https://github.com/iamoualiid/ai-writing-assistant"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/project-ai-writing-assistant-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-ai-writing-assistant-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-writing-assistant-dark.svg"><img src="assets/project-ai-writing-assistant-light.svg" width="828" alt="AI writing assistant. Summarises an article and links it to passages in a PDF. 2025"></picture></a>
+<a href="https://github.com/iamoualiid/JavaFX-Chat-Application"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/project-javafx-chat-application-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-javafx-chat-application-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-javafx-chat-application-dark.svg"><img src="assets/project-javafx-chat-application-light.svg" width="828" alt="JavaFX chat. Socket server that relays messages to every client. 2025"></picture></a>
+<a href="https://github.com/iamoualiid/tetris-game-js"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/project-tetris-game-js-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-tetris-game-js-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-tetris-game-js-dark.svg"><img src="assets/project-tetris-game-js-light.svg" width="828" alt="Tetris. The classic game in the browser, no framework. 2023"></picture></a>
+<br><br>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contributions-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/contributions-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="828" alt="28 contributions since October 2021. Busiest month: June 2023, with 6."></picture>
+<br><br>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/charts-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/charts-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/charts-dark.svg"><img src="assets/charts-light.svg" width="828" alt="Languages by code size, without HTML and CSS: Python 40%,  JavaScript 39%,  Java 21%. Running total of contributions: 28."></picture>
+</p>
+
+### Tools
+
+**Machine learning:** Python, scikit-learn, pandas, Hugging Face Transformers, GitHub Actions<br>
+**Desktop:** Java, JavaFX<br>
+**Web:** TypeScript, Next.js, React, Tailwind CSS, Supabase
