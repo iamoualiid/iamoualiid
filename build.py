@@ -123,13 +123,15 @@ def pick_projects(repos):
 
 
 def load_languages(repos):
+    """Average language mix of the projects, so one large project can't drown out the rest."""
     totals = {}
     for repo in repos:
         if repo["fork"] or repo["name"].lower() == USER.lower():
             continue
-        for lang, size in json.loads(fetch(repo["languages_url"])).items():
+        sizes = json.loads(fetch(repo["languages_url"]))
+        for lang, size in sizes.items():
             if lang not in MARKUP:
-                totals[lang] = totals.get(lang, 0) + size
+                totals[lang] = totals.get(lang, 0) + size / sum(sizes.values())
     if not totals:
         raise SystemExit("Could not read any repository languages")
     ranked = sorted(totals.items(), key=lambda kv: -kv[1])
@@ -350,13 +352,13 @@ def nice(top):
 def charts(theme, t, months, langs, narrow):
     W, H = (412, 470) if narrow else (828, 270)
     share = "  ".join(f"{k} {v:.0%}," for k, v in langs).rstrip(",")
-    cv = Canvas(W, H, f"Languages by code size, without HTML and CSS: {share}. Running total of contributions: {sum(months.values())}.")
+    cv = Canvas(W, H, f"Languages, with every project counted equally and without HTML and CSS: {share}. Running total of contributions: {sum(months.values())}.")
     cw = 412 if narrow else 390
 
     # --- languages: one bar split into parts
     cv.rule(0, cw, .75, t["rule"], 1.5)
     cv.text(0, 38, "Languages", 24, t["ink"], .4, -.025)
-    cv.text(0, 62, "Share of code, without HTML and CSS", 14.5, t["soft"])
+    cv.text(0, 62, "Every project counts equally, without HTML and CSS", 14.5, t["soft"])
     x, avail, spare = 0.0, cw - 2 * (len(langs) - 1), [t["extra"]]
     for i, (lang, v) in enumerate(langs):
         color = t["other"] if lang == "Other" else t["lang"].get(lang) or (spare.pop() if spare else t["other"])
